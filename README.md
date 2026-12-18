@@ -4,7 +4,7 @@
 
 **从存储卡到项目归档，完成素材导入、校验备份、转码与审阅。**
 
-[下载最新版](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [授权条款](LICENSE)
+[下载最新版](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
 免费使用 · 离线运行 · Windows / Linux / MacOS · 多语言
 
@@ -85,7 +85,7 @@ AutoCard 面向视频制作、摄影与录音素材管理：识别存储设备�
 
 内置中文与英文；将语言文件放入软件的 `language` 文件夹，即可扩展其他语言。
 
-本软件**免费使用，采用专有授权，不公开源代码**。使用与分发限制请参阅 [`LICENSE`](LICENSE)；第三方组件的许可声明见软件“关于”页面及随附许可文件。
+本软件**免费使用，采用专有授权，不公开源代码**。使用与分发限制请参阅 [`LICENSE`](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)；第三方组件的许可声明见软件“关于”页面及随附许可文件。
 
 > 重要素材请保留独立备份，确认备份完整后再删除原文件。
 
