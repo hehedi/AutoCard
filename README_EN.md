@@ -1,55 +1,54 @@
 [简体中文](README.md) | [English](README_EN.md)
 
-# AutoCard
+# AutoCard — One-Click Media Offload
 
-**Import, verify, back up, transcode, and review your media—from memory card to organized project archive.**
+**From memory cards to project archives: media ingest, verified backup, transcoding, and review.**
 
-[Download the Latest Release](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [License](LICENSE)
+[Download](https://github.com/hehedi/AutoPlay/releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [License](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
-Free to use · Works offline · Windows / Linux · Chinese / English
+Free · Windows / Linux / macOS · Multilingual
 
-AutoCard is designed for video production, photography, and audio recording workflows. It identifies media on storage devices, organizes files by date, project, camera, and card number, backs up to multiple destinations, and keeps verification results and task reports.
+AutoCard is designed for media management in video production, photography, and audio recording. It detects media across storage devices, organizes files by date, project, camera, and card number, supports simultaneous backup to multiple destinations, and retains checksum verification results alongside task reports.
 
-![AutoCard main window](docs/images/主界面.png)
+![AutoCard Main Interface](docs/images/主界面.png)
 
-## Key Features
+## Core Features
 
 | Feature | Description |
 | --- | --- |
-| **Card Offloading & Organization** | Identifies cameras and storage devices, and recognizes cards containing media from multiple sources. Import selected media types or all files on a device, organized by date, project, camera, and card number. |
-| **Verification & Backup** | Supports multiple backup destinations, incremental imports, duplicate checks, and available-space checks. Verifies file contents with xxHash (default), MD5, or SHA-256, and performs additional checks before deleting source files after offloading. If a check finds an issue, the affected source files are retained and the reason is shown. |
-| **Task Management** | Manage offload and transcoding tasks in one queue, with concurrency controls, pause and retry, resumable offloads, and recovery of eligible transcoding tasks. View task status across the same local network. |
-| **Transcoding & Proxies** | Hardware acceleration, HDR → SDR conversion, color conversion, LUT processing, and loudness normalization. Customize presets and parameters, and generate proxy files linked to their source media. |
-| **Media Browser** | Browse, search, and filter media on a card; inspect shooting parameters and media information. Hold Space for quick previews, capture frames, and mark media items. |
-| **Toolbox** | Live ingest on set, batch conversion for images, audio, and video, frame and audio extraction, and support for modular extensions. |
-| **Logs & Reports** | Search and filter operation logs, view detailed entries, and store logs locally or on network shares. Generate PDF task reports after offloading, with media details, verification results, archive locations, and deletion records. |
+| **Offload & Archiving** | Detects media from cameras, recording devices, and mixed cards; supports selective import by media type or full-drive import, archiving by date, project, camera, and card number. |
+| **Verified Backup** | Multi-destination backup, incremental import, duplicate detection, and disk space pre-checks; supports xxHash (default), MD5, and SHA-256 content verification, re-verifying after offload before deleting source files while preserving anomalous items and reporting the cause. |
+| **Task Management** | Unified queue for offload and transcoding with concurrency control, pause and retry, resumable offloads, and recovery for eligible transcoding tasks; supports viewing task status across the same local network (LAN). |
+| **Transcoding & Proxies** | Hardware acceleration, HDR → SDR, color space conversion, LUT application, and loudness normalization; supports custom presets and parameters to generate and link proxies. |
+| **Media Browsing** | Browse, search, and filter on-card media, and inspect shooting parameters and media metadata; hold Space for quick preview, with support for screenshots and media tagging. |
+| **Toolbox** | On-set online import, batch format conversion for images, audio, and video, plus frame and audio extraction; supports modular extensions. |
+| **Logs & Reports** | Search, filter, and inspect detailed operation logs stored locally or in shared network directories; generates PDF task reports after offload documenting media lists, verification results, archive locations, and deletion operations. |
 
-## Media Browser
+## Media Browser (Powered by AutoPlay)
+Hover over any item in the Media Browser and hold Space to preview; supports keeping the preview window open, taking screenshots, and tagging media.
 
-Hover over an item in the media browser and hold **Space** to preview it. You can also keep the preview open, capture frames, and mark media items.
-
-- **Professional Media Playback**: Play professional media such as MXF, ProRes, BRAW, R3D, and ARRIRAW / ARRICORE, view camera RAW photos, and inspect shooting parameters and media metadata.
-- **Frame-Accurate Review**: Step forward or backward one frame at a time, use SMPTE timecode and precise seeking, and capture frames. Choose full-resolution playback or reduced-resolution modes to inspect detail or reduce playback load.
-- **LUT & HDR Preview**: Apply LUTs to preview color transforms, with support for HDR display, brightness adaptation, and HDR → SDR mapping. Preview adjustments do not modify the source media.
-- **A/B Comparison**: Compare originals, proxies, and differently processed versions using reference images or videos, an adjustable split view, side-by-side comparison, frame alignment, and a difference view.
-- **Video & Audio Analysis**: Inspect exposure, color, and sound with a luma waveform, RGB histogram, white balance aids, and per-channel audio waveforms and spectrograms.
+- **Professional Media Playback**: Supports MXF, ProRes, BRAW, R3D, ARRIRAW / ARRICORE, and other video formats alongside camera RAW photos, with full access to shooting parameters and media metadata.
+- **Frame-Accurate Review**: Forward and backward frame stepping, SMPTE timecode, precise seeking, and frame capture; offers native and multiple playback resolutions to inspect fine details or reduce playback load.
+- **LUT & HDR Preview**: Load LUTs to preview color-converted looks, with support for HDR display, luminance adaptation, and HDR → SDR mapping; preview adjustments do not modify source files.
+- **A/B Visual Comparison**: Supports split-screen wipe, side-by-side comparison, reference stills or videos, frame alignment, and difference maps for comparing camera originals, proxies, and processed versions.
+- **Image & Audio Analysis**: Provides luma waveform, RGB histogram, white balance assist, as well as per-channel audio waveforms and spectrum analyzers to help check exposure, color, and sound.
 
 ## Download & Installation
 
-1. Download a version from [Releases](../../releases). See its release notes for supported platforms.
-2. For the Windows installer, keep `Setup.exe` and its matching `Setup-1.bin` data file from the same release in the same folder, then run `Setup.exe`.
-3. Select AutoCard, AutoPlay, and the components you need during installation. Some professional decoders and additional features are provided as optional components. All components are free; install only what you need to save disk space.
+1. Download the corresponding version from [Releases](https://github.com/hehedi/AutoPlay/releases). Refer to each version's release notes for supported platforms.
+2. For the Windows installer, `Setup.exe` and the accompanying `Setup-1.bin` data file must come from the same release version and be placed in the same directory before running the installer.
+3. Select feature components as needed during installation. Certain professional codecs and extended features are offered as optional components so you can tailor the setup and save disk space.
 
 ## More Screenshots
 
 <details>
-<summary>Completed Offloads & Logs</summary>
+<summary>Offload Completion & Logs</summary>
 
-![Offload completion screen](docs/images/完成界面.png)
+![Offload Completed Interface](docs/images/完成界面.png)
 
-![Operation logs](docs/images/日志.png)
+![Logs](docs/images/日志.png)
 
-After an offload, a PDF task report is generated in the project folder. It includes an import summary, media thumbnails, technical parameters, verification results, and full destination paths, and records subsequent deletion operations.
+After offloading, a PDF task report is generated in the project directory containing an import overview, media thumbnails, media parameters, verification results, and full destination paths, while also recording any subsequent deletion operations.
 
 </details>
 
@@ -58,36 +57,36 @@ After an offload, a PDF task report is generated in the project folder. It inclu
 
 ![Transcoding](docs/images/转码.png)
 
-![LUT processing](docs/images/LUT还原.png)
+![LUT Application](docs/images/LUT还原.png)
 
-![Transcoding task details](docs/images/转码详情.png)
+![Transcoding Details](docs/images/转码详情.png)
 
 </details>
 
 <details>
 <summary>Media Browser & Quick Preview</summary>
 
-![Media browser details](docs/images/素材浏览器详情.png)
+![Media Browser Details](docs/images/素材浏览器详情.png)
 
-![Quick preview in the media browser](docs/images/素材浏览器快速预览.png)
+![Media Browser Quick Preview](docs/images/素材浏览器快速预览.png)
 
 </details>
 
 <details>
-<summary>Toolbox & Live Ingest</summary>
+<summary>Toolbox & Online Import</summary>
 
-![Toolbox](docs/images/工具箱界面.png)
+![Toolbox Interface](docs/images/工具箱界面.png)
 
-![Live ingest](docs/images/在线导入.png)
+![Online Import](docs/images/在线导入.png)
 
 </details>
 
-## Languages & License
+## Language & License
 
-Chinese and English are included. Add language files to the application's `language` folder to enable additional languages.
+Chinese and English are built in; place additional language files into the software's `language` folder to add other languages.
 
-This software is **free to use under a proprietary license; its source code is not publicly available**. See [`LICENSE`](LICENSE) for usage and distribution restrictions. Third-party license notices are available on the application's About page and in the included license files.
+This software is **free to use under a proprietary license and does not disclose its source code**. Please refer to [`LICENSE`](https://github.com/hehedi/AutoPlay/blob/main/LICENSE) for usage and distribution restrictions; third-party component license notices can be found on the software's "About" page and in the accompanying license files.
 
-> Keep independent backups of important media. Verify that your backups are complete before deleting the original files.
+> Please keep independent backups of important media and confirm backup integrity before deleting original files.
 
 Copyright © 2026 **hehedi**. All Rights Reserved.
