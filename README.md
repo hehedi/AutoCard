@@ -4,9 +4,9 @@
 
 **从存储卡到项目归档，完成素材导入、校验备份、转码与审阅。**
 
-[下载最新版](../../releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
+[下载软件](https://github.com/hehedi/AutoPlay/releases) · [AutoPlay](https://github.com/hehedi/AutoPlay) · [AutoLibrary](https://github.com/hehedi/AutoLibrary) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
-免费使用 · 离线运行 · Windows / Linux / MacOS · 多语言
+免费 · Windows / Linux / MacOS · 多语言
 
 AutoCard 面向视频制作、摄影与录音素材管理：识别存储设备中的素材，按日期、项目、机位和卡号整理，支持同时备份到多个目标，并保留校验结果与任务报告。
 
@@ -24,7 +24,7 @@ AutoCard 面向视频制作、摄影与录音素材管理：识别存储设备�
 | **工具箱** | 现场在线导入，图片、音频和视频批量格式转换，抽帧与音频提取；支持模块化扩展。 |
 | **日志与报告** | 操作日志支持搜索、筛选和详情查看，可使用本地或网络共享目录；导卡后生成 PDF 任务报告，记录素材明细、校验结果、归档位置与删除操作。 |
 
-## 素材浏览器
+## 素材浏览器（基于AutoPlay）
 鼠标指向素材浏览器中的素材，按住空格即可预览；支持保持窗口、截图与素材标记。
 
 - **专业素材回放**：支持 MXF、ProRes、BRAW、R3D、ARRIRAW / ARRICORE 等素材及相机 RAW 照片，可查看拍摄参数与媒体元数据。
@@ -35,7 +35,7 @@ AutoCard 面向视频制作、摄影与录音素材管理：识别存储设备�
 
 ## 下载与安装
 
-1. 在 [Releases](../../releases) 下载对应版本，平台支持范围以该版本发布说明为准。
+1. 在 [下载软件](https://github.com/hehedi/AutoPlay/releases) 下载对应版本，平台支持范围以该版本发布说明为准。
 2. Windows 安装包中的 `Setup.exe` 与同名 `Setup-1.bin` 数据文件须来自同一版本，放在同一目录后运行安装程序。
 3. 安装时可按需选择功能组件。部分专业解码和扩展功能通过可选组件提供，可根据使用需求选择并节省磁盘空间。
 
